@@ -4,9 +4,9 @@
 
 1,000 real .vc one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [76,081 names on .vc](https://unique.domains/tld/vc); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [79,395 names on .vc](https://unique.domains/tld/vc); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-65,782 one-word .vc names are free to register today. Cheapest first year $26.06 at Porkbun, renewal $26.06 there. 57 .vc sales in the last 12 months, median $360.
+68,667 one-word .vc names are free to register today. Cheapest first year $26.06 at Porkbun, renewal $26.06 there. 57 .vc sales in the last 12 months, median $360.
 
 Live page: [unique.domains/tld/vc](https://unique.domains/tld/vc?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=top_tld_page)
 
@@ -51,7 +51,7 @@ The first 20 rows of the file, in the file's order.
 | plaster.vc     | available | $32.98         | $41.98        | high           | low    | 7      |
 | sublicensee.vc | available | $32.98         | $41.98        | high           | low    | 11     |
 | highstand.vc   | available | $27.50         | $27.50        | high           | low    | 9      |
-| juryman.vc     | available | $32.98         | $41.98        | high           | low    | 7      |
+| soc.vc         | resell    | —              | —             | high           | medium | 3      |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 37,148 names in the live list today.
+- The files hold 1,000 rows of the 40,998 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
