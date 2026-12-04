@@ -4,9 +4,9 @@
 
 1,000 real .vc one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [83,747 names on .vc](https://unique.domains/tld/vc); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [87,876 names on .vc](https://unique.domains/tld/vc); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-72,592 one-word .vc names are free to register today. Cheapest first year $26.06 at Porkbun, renewal $26.06 there. 57 .vc sales in the last 12 months, median $360.
+76,341 one-word .vc names are free to register today. Cheapest first year $26.06 at Porkbun, renewal $26.06 there. 57 .vc sales in the last 12 months, median $360.
 
 Live page: [unique.domains/tld/vc](https://unique.domains/tld/vc?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=top_tld_page)
 
@@ -32,13 +32,19 @@ The first 20 rows of the file, in the file's order.
 
 | domain         | status    | purchase_price | renewal_price | attractiveness | demand | length |
 | -------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
+| mone.vc        | available | $27.50         | $27.50        | high           | medium | 4      |
 | spawned.vc     | available | $27.50         | $27.50        | medium         | low    | 7      |
 | mothering.vc   | available | $27.50         | $27.50        | high           | low    | 9      |
 | sto.vc         | available | $32.98         | $41.98        | high           | low    | 3      |
+| clickety.vc    | available | $27.50         | $27.50        | high           | low    | 8      |
 | poached.vc     | available | $32.98         | $41.98        | high           | low    | 7      |
+| polariton.vc   | available | $27.50         | $27.50        | high           | low    | 9      |
+| stimulatory.vc | available | $27.50         | $27.50        | medium         | low    | 11     |
 | spork.vc       | available | $49.99         | $49.99        | high           | medium | 5      |
+| jejune.vc      | available | $27.50         | $27.50        | medium         | low    | 6      |
 | pectic.vc      | available | $32.98         | $41.98        | medium         | low    | 6      |
 | aec.vc         | available | $32.98         | $41.98        | high           | low    | 3      |
+| appetize.vc    | available | $26.06         | $26.06        | high           | low    | 8      |
 | involving.vc   | available | $27.50         | $27.50        | medium         | low    | 9      |
 | sonne.vc       | available | $27.50         | $27.50        | high           | low    | 5      |
 | didelphis.vc   | available | $27.50         | $27.50        | high           | low    | 9      |
@@ -46,12 +52,6 @@ The first 20 rows of the file, in the file's order.
 | grallock.vc    | available | $27.50         | $27.50        | high           | low    | 8      |
 | internets.vc   | available | $32.98         | $41.98        | medium         | low    | 9      |
 | dlc.vc         | available | $26.06         | $26.06        | high           | low    | 3      |
-| crimp.vc       | available | $27.50         | $27.50        | high           | low    | 5      |
-| mihrab.vc      | available | $27.50         | $27.50        | high           | low    | 6      |
-| interleukin.vc | available | $26.06         | $26.06        | high           | low    | 11     |
-| plaster.vc     | available | $32.98         | $41.98        | high           | low    | 7      |
-| sublicensee.vc | available | $32.98         | $41.98        | high           | low    | 11     |
-| highstand.vc   | available | $27.50         | $27.50        | high           | low    | 9      |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 44,506 names in the live list today.
+- The files hold 1,000 rows of the 46,356 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
