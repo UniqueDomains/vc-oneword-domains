@@ -1,18 +1,26 @@
-# Available .VC One-Word Domains
+# 78,057 Available One-Word .vc Domains
 
-**Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=top_home).
+78,057 one-word .vc names are free to register today. Cheapest first year $26.06 at Porkbun, renewal $26.06 there. 57 .vc sales in the last 12 months, median $360.
 
-1,000 real .vc one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
+This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/vc?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-Each word exists once on each ending. Unique.domains tracks [87,876 names on .vc](https://unique.domains/tld/vc); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+**[See all 78,057 names at unique.domains/tld/vc](https://unique.domains/tld/vc?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/vc-oneword-domains/raw/main/vc.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/vc-oneword-domains/raw/main/vc.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/vc-oneword-domains/stargazers)
 
-76,341 one-word .vc names are free to register today. Cheapest first year $26.06 at Porkbun, renewal $26.06 there. 57 .vc sales in the last 12 months, median $360.
+**How many one-word .vc domains are still available?**
 
-Live page: [unique.domains/tld/vc](https://unique.domains/tld/vc?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=top_tld_page)
+78,057 of the 89,655 .vc names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
-<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
+**How much does a .vc domain cost?**
+
+Porkbun is the cheapest first year today at $26.06, and renews at $26.06.
+
+**What do .vc domains sell for?**
+
+57 .vc sales in the last 12 months, median $360.
 
 ## Download
+
+<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
 
 - [vc.csv](https://github.com/UniqueDomains/vc-oneword-domains/raw/main/vc.csv), 1,000 rows
 - [vc.json](https://github.com/UniqueDomains/vc-oneword-domains/raw/main/vc.json), 1,000 rows
@@ -24,34 +32,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/vc-oneword-dom
 print(df.head())
 ```
 
-Also on Kaggle, with every ending: [One-Word Domains by Ending](https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/oneword-domains-by-ending"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain         | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| -------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| mone.vc        | available | $27.50         | $27.50        | high           | medium | 4      |
-| spawned.vc     | available | $27.50         | $27.50        | medium         | low    | 7      |
-| mothering.vc   | available | $27.50         | $27.50        | high           | low    | 9      |
-| sto.vc         | available | $32.98         | $41.98        | high           | low    | 3      |
-| clickety.vc    | available | $27.50         | $27.50        | high           | low    | 8      |
-| poached.vc     | available | $32.98         | $41.98        | high           | low    | 7      |
-| polariton.vc   | available | $27.50         | $27.50        | high           | low    | 9      |
-| stimulatory.vc | available | $27.50         | $27.50        | medium         | low    | 11     |
-| spork.vc       | available | $49.99         | $49.99        | high           | medium | 5      |
-| jejune.vc      | available | $27.50         | $27.50        | medium         | low    | 6      |
-| pectic.vc      | available | $32.98         | $41.98        | medium         | low    | 6      |
-| aec.vc         | available | $32.98         | $41.98        | high           | low    | 3      |
-| appetize.vc    | available | $26.06         | $26.06        | high           | low    | 8      |
-| involving.vc   | available | $27.50         | $27.50        | medium         | low    | 9      |
-| sonne.vc       | available | $27.50         | $27.50        | high           | low    | 5      |
-| didelphis.vc   | available | $27.50         | $27.50        | high           | low    | 9      |
-| beachroller.vc | available | $32.98         | $41.98        | high           | low    | 11     |
-| grallock.vc    | available | $27.50         | $27.50        | high           | low    | 8      |
-| internets.vc   | available | $32.98         | $41.98        | medium         | low    | 9      |
-| dlc.vc         | available | $26.06         | $26.06        | high           | low    | 3      |
+| domain            | status    | purchase_price | renewal_price | demand | length |
+| ----------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abbot.vc          | available | $32.98         | $41.98        | low    | 5      |
+| abm.vc            | resell    | —              | —             | medium | 3      |
+| absinthe.vc       | available | $32.98         | $41.98        | low    | 8      |
+| absolutistical.vc | available | $32.98         | $41.98        | low    | 14     |
+| abyme.vc          | available | $27.50         | $27.50        | low    | 5      |
+| acephobe.vc       | available | $32.98         | $41.98        | low    | 8      |
+| acquiescence.vc   | available | $27.50         | $27.50        | low    | 12     |
+| activer.vc        | available | $27.50         | $27.50        | low    | 7      |
+| adores.vc         | available | $27.50         | $27.50        | low    | 6      |
+| adventurer.vc     | available | $32.98         | $41.98        | low    | 10     |
+| aec.vc            | available | $32.98         | $41.98        | low    | 3      |
+| affecting.vc      | available | $32.98         | $41.98        | low    | 9      |
+| affined.vc        | available | $32.98         | $41.98        | low    | 7      |
+| afflicted.vc      | available | $26.06         | $26.06        | low    | 9      |
+| aftermarket.vc    | available | $27.50         | $27.50        | low    | 11     |
+| airfoil.vc        | available | $32.98         | $41.98        | low    | 7      |
+| airway.vc         | available | $32.98         | $41.98        | low    | 6      |
+| alacrity.vc       | available | $32.98         | $41.98        | low    | 8      |
+| alchemical.vc     | available | $32.98         | $41.98        | low    | 10     |
+| alfresco.vc       | available | $32.98         | $41.98        | low    | 8      |
 
 ## What is in the data
 
@@ -70,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 46,356 names in the live list today.
+- The files hold 1,000 rows of the 49,834 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
