@@ -1,14 +1,14 @@
-# 78,057 Available One-Word .vc Domains
+# 81,524 Available One-Word .vc Domains
 
-78,057 one-word .vc names are free to register today. Cheapest first year $26.06 at Porkbun, renewal $26.06 there. 57 .vc sales in the last 12 months, median $360.
+81,524 one-word .vc names are free to register today. Cheapest first year $26.06 at Porkbun, renewal $26.06 there. 58 .vc sales in the last 12 months, median $485.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/vc?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 78,057 names at unique.domains/tld/vc](https://unique.domains/tld/vc?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/vc-oneword-domains/raw/main/vc.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/vc-oneword-domains/raw/main/vc.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/vc-oneword-domains/stargazers)
+**[See all 81,524 names at unique.domains/tld/vc](https://unique.domains/tld/vc?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/vc-oneword-domains/raw/main/vc.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/vc-oneword-domains/raw/main/vc.json) • [.com list (5,194 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (44,891 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/vc-oneword-domains/stargazers)
 
 **How many one-word .vc domains are still available?**
 
-78,057 of the 89,655 .vc names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+81,524 of the 93,220 .vc names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .vc domain cost?**
 
@@ -16,7 +16,7 @@ Porkbun is the cheapest first year today at $26.06, and renews at $26.06.
 
 **What do .vc domains sell for?**
 
-57 .vc sales in the last 12 months, median $360.
+58 .vc sales in the last 12 months, median $485.
 
 ## Download
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 49,834 names in the live list today.
+- The files hold 1,000 rows of the 54,517 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
@@ -119,6 +119,7 @@ One-word domains by ending:
 - [.now](https://github.com/UniqueDomains/now-oneword-domains), [page](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=related_tld_page)
 - [.org](https://github.com/UniqueDomains/org-oneword-domains), [page](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=related_tld_page)
 - [.sh](https://github.com/UniqueDomains/sh-oneword-domains), [page](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=related_tld_page)
+- [.si](https://github.com/UniqueDomains/si-oneword-domains), [page](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=related_tld_page)
 - [.to](https://github.com/UniqueDomains/to-oneword-domains), [page](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=related_tld_page)
 - [.tv](https://github.com/UniqueDomains/tv-oneword-domains), [page](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=related_tld_page)
 - [.uk](https://github.com/UniqueDomains/uk-oneword-domains), [page](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=related_tld_page)
