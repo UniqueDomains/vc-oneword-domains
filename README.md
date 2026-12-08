@@ -1,14 +1,14 @@
-# 85,790 Available One-Word .vc Domains
+# 90,258 Available One-Word .vc Domains
 
-85,790 one-word .vc names are free to register today. Cheapest first year $26.06 at Porkbun, renewal $26.06 there. 58 .vc sales in the last 12 months, median $485.
+90,258 one-word .vc names are free to register today. Cheapest first year $26.06 at Porkbun, renewal $26.06 there. 58 .vc sales in the last 12 months, median $485.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/vc?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 85,790 names at unique.domains/tld/vc](https://unique.domains/tld/vc?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/vc-oneword-domains/raw/main/vc.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/vc-oneword-domains/raw/main/vc.json) • [.com list (5,574 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (47,469 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/vc-oneword-domains/stargazers)
+**[See all 90,258 names at unique.domains/tld/vc](https://unique.domains/tld/vc?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/vc-oneword-domains/raw/main/vc.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/vc-oneword-domains/raw/main/vc.json) • [.com list (6,376 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (50,584 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/vc-oneword-domains/stargazers)
 
 **How many one-word .vc domains are still available?**
 
-85,790 of the 97,571 .vc names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+90,258 of the 102,115 .vc names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .vc domain cost?**
 
@@ -49,17 +49,17 @@ The first 20 names of the file in alphabetical order.
 | acquiescence.vc   | available | $27.50         | $27.50        | low    | 12     |
 | activer.vc        | available | $27.50         | $27.50        | low    | 7      |
 | adores.vc         | available | $27.50         | $27.50        | low    | 6      |
-| adventurer.vc     | available | $32.98         | $41.98        | low    | 10     |
 | aec.vc            | available | $32.98         | $41.98        | low    | 3      |
+| aerobeacon.vc     | available | $32.98         | $41.98        | low    | 10     |
 | affecting.vc      | available | $32.98         | $41.98        | low    | 9      |
 | affined.vc        | available | $32.98         | $41.98        | low    | 7      |
 | afflicted.vc      | available | $26.06         | $26.06        | low    | 9      |
 | aftermarket.vc    | available | $27.50         | $27.50        | low    | 11     |
 | airfoil.vc        | available | $32.98         | $41.98        | low    | 7      |
 | airway.vc         | available | $32.98         | $41.98        | low    | 6      |
-| alacrity.vc       | available | $32.98         | $41.98        | low    | 8      |
 | alchemical.vc     | available | $32.98         | $41.98        | low    | 10     |
 | alfresco.vc       | available | $32.98         | $41.98        | low    | 8      |
+| almightyship.vc   | available | $27.50         | $27.50        | low    | 12     |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 59,090 names in the live list today.
+- The files hold 1,000 rows of the 63,583 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
