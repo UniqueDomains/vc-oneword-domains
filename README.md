@@ -1,14 +1,14 @@
-# 142,463 Available One-Word .vc Domains
+# 146,814 Available One-Word .vc Domains
 
-142,463 one-word .vc names are free to register today. Cheapest first year $26.06 at Porkbun, renewal $26.06 there. 53 .vc sales in the last 12 months, median $610.
+146,814 one-word .vc names are free to register today. Cheapest first year $26.06 at Porkbun, renewal $26.06 there. 53 .vc sales in the last 12 months, median $610.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/vc?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 142,463 names at unique.domains/tld/vc](https://unique.domains/tld/vc?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/vc-oneword-domains/raw/main/vc.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/vc-oneword-domains/raw/main/vc.json) • [.com list (17,845 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (88,493 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (28,824)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/vc-oneword-domains/stargazers)
+**[See all 146,814 names at unique.domains/tld/vc](https://unique.domains/tld/vc?utm_source=github&utm_medium=referral&utm_campaign=repo_vc_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/vc-oneword-domains/raw/main/vc.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/vc-oneword-domains/raw/main/vc.json) • [.com list (19,913 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (92,404 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (29,779)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/vc-oneword-domains/stargazers)
 
 **How many one-word .vc domains are still available?**
 
-142,463 of the 155,249 .vc names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+146,814 of the 159,690 .vc names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .vc domain cost?**
 
@@ -47,6 +47,7 @@ The first 20 names of the file in alphabetical order.
 | accessway.vc    | available | $27.50         | $27.50        | low    | 9      |
 | accoladed.vc    | available | $32.98         | $41.98        | low    | 9      |
 | acephobe.vc     | available | $32.98         | $41.98        | low    | 8      |
+| acharnement.vc  | available | $32.98         | $41.98        | low    | 11     |
 | acidanthera.vc  | available | $32.98         | $41.98        | low    | 11     |
 | acridivore.vc   | available | $32.98         | $41.98        | low    | 10     |
 | acropsin.vc     | available | $27.50         | $27.50        | low    | 8      |
@@ -59,7 +60,6 @@ The first 20 names of the file in alphabetical order.
 | afflicted.vc    | available | $26.06         | $26.06        | low    | 9      |
 | aftanoon.vc     | available | $32.98         | $41.98        | low    | 8      |
 | afterdeck.vc    | available | $27.50         | $27.50        | low    | 9      |
-| aftermarket.vc  | available | $27.50         | $27.50        | low    | 11     |
 
 ## What is in the data
 
